@@ -35,7 +35,8 @@ Scriptable scripts (`../www/resources/widgets`).
   a page to write in `../www` when the plugin is released (validate warns
   until then). Distribution: a `.streamDeckPlugin` from `npm run pack`,
   later the Elgato Marketplace (submitted by the user).
-- Public, MIT. Repo `mettrhq/mettr-streamdeck` (to be created by the user).
+- Public, MIT. Repo `mettrhq/mettr-streamdeck` (created 2026-12-08), CI in
+  `.github/workflows/ci.yml`.
 - Gates: `npm run typecheck`, `npm test` (100% coverage), `npm run build`,
   `npm run validate`, `npm audit`.
 
