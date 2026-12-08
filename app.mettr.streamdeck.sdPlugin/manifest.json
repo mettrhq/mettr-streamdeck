@@ -1,0 +1,64 @@
+{
+    "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+    "Name": "mettr",
+    "Version": "0.1.0.0",
+    "Author": "mettr",
+    "Description": "Who is on your sites right now, and any tile of your mettr dashboard, live on a key",
+    "URL": "https://mettr.app/docs/stream-deck",
+    "SupportURL": "https://mettr.app/contact",
+    "UUID": "app.mettr.streamdeck",
+    "Category": "mettr",
+    "CategoryIcon": "imgs/plugin/category",
+    "Icon": "imgs/plugin/icon",
+    "CodePath": "bin/plugin.js",
+    "SDKVersion": 3,
+    "Software": {
+        "MinimumVersion": "7.1"
+    },
+    "OS": [
+        {
+            "Platform": "mac",
+            "MinimumVersion": "12"
+        },
+        {
+            "Platform": "windows",
+            "MinimumVersion": "10"
+        }
+    ],
+    "Nodejs": {
+        "Version": "24",
+        "Debug": "disabled"
+    },
+    "Actions": [
+        {
+            "Name": "Site",
+            "UUID": "app.mettr.streamdeck.site",
+            "Icon": "imgs/actions/site",
+            "Tooltip": "Who is on a site right now, and its views against the usual",
+            "PropertyInspectorPath": "ui/site.html",
+            "Controllers": ["Keypad"],
+            "SupportedInMultiActions": false,
+            "States": [
+                {
+                    "Image": "imgs/actions/site-key",
+                    "ShowTitle": false
+                }
+            ]
+        },
+        {
+            "Name": "Panel",
+            "UUID": "app.mettr.streamdeck.panel",
+            "Icon": "imgs/actions/panel",
+            "Tooltip": "A tile, top list or chart of a mettr dashboard",
+            "PropertyInspectorPath": "ui/panel.html",
+            "Controllers": ["Keypad"],
+            "SupportedInMultiActions": false,
+            "States": [
+                {
+                    "Image": "imgs/actions/panel-key",
+                    "ShowTitle": false
+                }
+            ]
+        }
+    ]
+}

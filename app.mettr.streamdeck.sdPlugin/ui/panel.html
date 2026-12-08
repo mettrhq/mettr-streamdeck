@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>mettr Panel</title>
+        <link rel="stylesheet" href="pi.css" />
+    </head>
+    <body>
+        <div class="row">
+            <label for="site">Site</label>
+            <select id="site"></select>
+        </div>
+        <div class="row">
+            <label for="panel">Panel</label>
+            <select id="panel"></select>
+        </div>
+        <div class="row">
+            <label for="period">Range</label>
+            <select id="period">
+                <option value="">The panel's own</option>
+                <option value="30m">Last 30 minutes</option>
+                <option value="1h">Last hour</option>
+                <option value="6h">Last 6 hours</option>
+                <option value="12h">Last 12 hours</option>
+                <option value="24h">Last 24 hours</option>
+                <option value="7d">Last 7 days</option>
+                <option value="14d">Last 14 days</option>
+                <option value="30d">Last 30 days</option>
+                <option value="90d">Last 90 days</option>
+            </select>
+        </div>
+        <p class="hint">A tile, a top list or a chart of the site's dashboard. Press to refresh, hold to open the dashboard</p>
+        <div id="status"></div>
+        <hr />
+        <div class="row">
+            <label for="url">mettr</label>
+            <input id="url" type="url" placeholder="https://mettr.app" spellcheck="false" />
+        </div>
+        <div class="row">
+            <label for="token">Read token</label>
+            <input id="token" type="password" placeholder="mt_read_…" spellcheck="false" autocomplete="off" />
+        </div>
+        <p class="hint">Shared by every mettr key. <a id="make-token" href="#">Make a read token</a> in mettr's Settings, Connected apps</p>
+        <script src="pi.js"></script>
+    </body>
+</html>

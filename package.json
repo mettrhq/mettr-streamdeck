@@ -1,0 +1,36 @@
+{
+    "name": "mettr-streamdeck",
+    "private": true,
+    "version": "0.1.0",
+    "description": "mettr for Stream Deck: who is on your sites right now, and any dashboard tile, on a key",
+    "license": "MIT",
+    "type": "module",
+    "homepage": "https://mettr.app/docs/stream-deck",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mettrhq/mettr-streamdeck.git"
+    },
+    "engines": {
+        "node": ">=24"
+    },
+    "scripts": {
+        "build": "node scripts/build.mjs",
+        "watch": "node scripts/build.mjs --watch",
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run --coverage",
+        "validate": "streamdeck validate app.mettr.streamdeck.sdPlugin",
+        "pack": "npm run build && streamdeck pack app.mettr.streamdeck.sdPlugin --force"
+    },
+    "dependencies": {
+        "@elgato/streamdeck": "3.0.7"
+    },
+    "devDependencies": {
+        "@elgato/cli": "1.10.6",
+        "@types/node": "24.19.4",
+        "@vitest/coverage-v8": "5.1.2",
+        "esbuild": "0.28.2",
+        "jsdom": "31.0.1",
+        "typescript": "7.0.2",
+        "vitest": "5.1.2"
+    }
+}

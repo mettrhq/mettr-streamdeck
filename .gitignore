@@ -1,0 +1,11 @@
+node_modules/
+coverage/
+*.streamDeckPlugin
+.DS_Store
+/.idea
+/.vscode
+
+# Built by npm run build
+app.mettr.streamdeck.sdPlugin/bin/
+app.mettr.streamdeck.sdPlugin/ui/pi.js
+app.mettr.streamdeck.sdPlugin/logs/
